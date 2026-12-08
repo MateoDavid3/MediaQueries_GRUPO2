@@ -1,0 +1,62 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f3f6fa;
+  color: #1f2937;
+  line-height: 1.6;
+}
+
+.contenedor {
+  width: 90%;
+  max-width: 1140px;
+  margin: 0 auto;
+}
+
+.encabezado {
+  background-color: #1e3a5f;
+  color: #ffffff;
+  text-align: center;
+  padding: 42px 0;
+  border-bottom: 5px solid #3b82f6;
+}
+
+.subtitulo-superior {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+  color: #93c5fd;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.encabezado h1 {
+  font-size: 2rem;
+  margin-bottom: 12px;
+}
+
+.descripcion {
+  max-width: 650px;
+  margin: 0 auto;
+  color: #e2e8f0;
+  font-size: 1rem;
+}
+
+.pie {
+  background-color: #ffffff;
+  border-top: 1px solid #dde4ed;
+  text-align: center;
+  padding: 24px 0;
+  color: #475569;
+  font-size: 0.9rem;
+}
+
+.integrantes {
+  margin-top: 4px;
+  font-size: 0.85rem;
+  color: #64748b;
+}
