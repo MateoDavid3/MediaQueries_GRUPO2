@@ -138,11 +138,6 @@ body {
     }
 }
 
-@media screen and (min-width: 1200px), print {
-    .tarjeta {
-        padding: 26px;
-    }
-}
 
 /*CONDICION DE ORIENTACION PARA PORTRAIT*/
 @media screen and (orientation: portrait) {
