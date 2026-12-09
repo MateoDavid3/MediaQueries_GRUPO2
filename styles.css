@@ -127,3 +127,19 @@ body {
   .tarjeta { border-top-color: #0d9488; }
   .etiqueta { background-color: #f0fdfa; color: #0f766e; }
 }
+@media screen and (min-width: 1024px) {
+    .galeria {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 26px;
+    }
+
+    .encabezado h1 {
+        font-size: 2.35rem;
+    }
+}
+
+@media screen and (min-width: 1200px), print {
+    .tarjeta {
+        padding: 26px;
+    }
+}
