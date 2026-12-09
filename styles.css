@@ -122,3 +122,8 @@ body {
   .encabezado { padding: 30px 0; border-bottom-color: #0ea5e9; }
   .encabezado h1 { font-size: 1.65rem; }
 }
+@media screen and (min-width: 640px) and (max-width: 1023px) {
+  .galeria { grid-template-columns: repeat(2, 1fr); gap: 22px; }
+  .tarjeta { border-top-color: #0d9488; }
+  .etiqueta { background-color: #f0fdfa; color: #0f766e; }
+}
