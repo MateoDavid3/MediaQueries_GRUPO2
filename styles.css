@@ -148,13 +148,13 @@ body {
     padding-top: 28px; 
   } 
 }
- @media screen and (orientation: landscape)
+@media screen and (orientation: landscape)
  { 
   .galeria { 
     padding-top: 40px;
    } 
-  }
-  @media print { 
+}
+@media print { 
     body {
        background-color: #ffffff; color: #000000; 
       } 
@@ -164,11 +164,15 @@ body {
          { 
           color: #222222; 
         } 
-      }
-      @media print { 
+}
+@media print { 
         .galeria {
            grid-template-columns: repeat(2, 1fr); gap: 14px; 
           } .tarjeta {
              box-shadow: none; border: 1px solid #666666; break-inside: avoid; 
             }
-           }
+}
+.tarjeta code { 
+  overflow-wrap: anywhere;
+ }
+    
