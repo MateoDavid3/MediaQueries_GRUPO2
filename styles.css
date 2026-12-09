@@ -64,22 +64,22 @@ body {
 .galeria {
     display: grid;
     grid-template-columns: 1fr;
-    gap: 1.5rem;
-    margin-top: 2rem;
+    gap: 20px;
+    padding: 36 px 0 44px;
 }
 
 .tarjeta {
     background-color: #ffffff;
-    border-radius: 12px;
-    padding: 1.5rem;
-    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
     border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 24px;
+    box-shadow:  0 4px 12px rgba(15, 23, 42, 0.06);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 .tarjeta:hover {
     transform: translateY(-4px);
-    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+    box-shadow: 0 10px 20px rgba(15, 23, 42, 0.12);
 }
 
 .etiqueta {
@@ -88,45 +88,45 @@ body {
     color:#3730a3;
     font-size: 0.75rem;
     font-weight: 700;
-    padding: 0.25rem 0.625rem;
-    border-radius: 9999px;
-    text-transform: uppercase;
-    letter-spacing: 0.05rem;
-    margin-bottom: 0.75rem;
+    padding: 4px 10px;
+    border-radius: 4px;
+    margin-bottom: 12px;
 }
 
 .tarjeta h2 {
     font-size: 1.25rem;
     color: #1e293b;
-    margin-bottom: 0.5rem;
+    margin-bottom: 10px;
 }
 
 .tarjeta p {
     color: #64748b;
     font-size: 0.95rem;
-    line-height: 1.5;
-    margin-bottom: 1rem;
+    margin-bottom: 16px;
 }
 
 .tarjeta code {
-    display: inline-block;
+    display: block;
     background-color: #f1f5f9;
     color: #0f172a;
     font-family: 'Courier New', Courier, monospace;
     font-size: 0.85rem;
-    padding: 0.25rem 0.5rem;
-    border-radius: 4px;
+    padding: 8px 10px;
+    border-radius: 6px;
     border: 1px solid #cbd5e1;
 }
+
 @media screen and (max-width: 639px) {
   .encabezado { padding: 30px 0; border-bottom-color: #0ea5e9; }
   .encabezado h1 { font-size: 1.65rem; }
 }
+
 @media screen and (min-width: 640px) and (max-width: 1023px) {
   .galeria { grid-template-columns: repeat(2, 1fr); gap: 22px; }
   .tarjeta { border-top-color: #0d9488; }
   .etiqueta { background-color: #f0fdfa; color: #0f766e; }
 }
+
 @media screen and (min-width: 1024px) {
     .galeria {
         grid-template-columns: repeat(3, 1fr);
@@ -141,5 +141,52 @@ body {
 @media screen and (min-width: 1200px), print {
     .tarjeta {
         padding: 26px;
+    }
+}
+
+/*CONDICION DE ORIENTACION PARA PORTRAIT*/
+@media screen and (orientation: portrait) {
+    .galeria {
+        padding-top: 28px;
+    }
+}
+
+/*Y LANDSCAPE*/
+@media screen and (orientation: landscape) {
+    .galeria {
+        padding-top: 40px;
+    }
+}
+
+/*VERSION PARA IMPRIMIR*/
+@media print {
+    body {
+        background-color: #ffffff;
+        color: #000000;
+    }
+
+    .encabezado {
+        background-color: #ffffff;
+        color: #000000;
+        border-bottom: 2px solid #000000;
+        padding: 16px 0;
+    }
+
+    .subtitulo-superior,
+    .descripcion,
+    .tarjeta p,
+    .pie {
+        color: #222222;
+    }
+
+    .galeria {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 14px;
+    }
+
+    .tarjeta {
+        box-shadow: none;
+        border: 1px solid #666666;
+        break-inside: avoid;
     }
 }
