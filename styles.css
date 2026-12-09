@@ -143,3 +143,7 @@ body {
         padding: 26px;
     }
 }
+@media screen and (orientation: portrait)
+ { .galeria { padding-top: 28px; } 
+} @media screen and (orientation: landscape)
+ { .galeria { padding-top: 40px; } }
