@@ -25,13 +25,46 @@
         </article>
 
         <article class="tarjeta">
-                <span class="etiqueta">Punto 02</span>
-                <h2>Sintaxis de @media</h2>
-                <p>
-                    Se compone de la regla <code>@media</code>, un tipo de medio opcional (como <code>screen</code>) y una o varias condiciones entre paréntesis.
-                </p>
-                <code>@media screen and (max-width: 768px)</code>
-            </article>
+            <span class="etiqueta">Punto 02</span>
+            <h2>Sintaxis de @media</h2>
+            <p>
+                Se compone de la regla <code>@media</code>, un tipo de medio opcional (como <code>screen</code>) y una o varias condiciones entre paréntesis.
+            </p>
+            <code>@media screen and (max-width: 768px)</code>
+        </article>
+
+        <article class="tarjeta">
+            <span class="etiqueta">Punto 04</span>
+            <h2>Ancho y orientación</h2>
+            <p>Con <strong>min-width</strong> y <strong>max-width</strong> controlamos límites de ancho, y con <strong>orientation</strong> detectamos si la vista es vertical u horizontal.</p>
+            <code>(orientation: landscape)</code>
+        </article>
+
+  <article class="tarjeta">
+      <span class="etiqueta">Punto 05</span>
+
+      <h2>Operador and y comas</h2>
+    <p>
+        Usamos <strong>and</strong> cuando deben cumplirse
+        varias condiciones a la vez, y separamos con
+        <strong>comas (,)</strong> cuando basta con que
+        se cumpla una de ellas.
+    </p>
+    <code>(min-width: 640px) and (...)</code>
+</article> 
+
+<article class="tarjeta">
+      <span class="etiqueta">Punto 06</span>
+      
+    <h2>Puntos de ruptura</h2>
+    <p>
+        Los <strong>breakpoints</strong> son las medidas
+        en píxeles donde decidimos reorganizar las
+        columnas para celular, tablet o monitor de
+        escritorio.
+    </p>
+    <code>640px | 1024px</code>
+</article>
 
     </section>
   </main>
